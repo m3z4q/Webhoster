@@ -10,8 +10,8 @@ from telegram.ext import Application, CallbackQueryHandler, ChatJoinRequestHandl
 # Needs: pip install -U "python-telegram-bot>=22.7" flask requests
 
 # ─── CONFIG ───  (environment variable, or paste between the quotes)
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
-OWNER_ID = int(os.environ.get("OWNER_ID") or "0")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9282849224:AAHfgQa5R2h9aLrL_fvNGUHbqBqnK9xmAjs")
+OWNER_ID = int(os.environ.get("OWNER_ID") or "9113989281")
 
 DATA_DIR = os.environ.get("DATA_DIR", ".")  # on Render: the disk mount path
 DATA_FILE = os.path.join(DATA_DIR, "data.json")
